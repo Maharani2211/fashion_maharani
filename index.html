@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0"
+    />
+    <title>MRhijab by maharani</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Marcellus&family=Quicksand:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <!-- ================= SIDEBAR ================= -->
+      <aside class="sidebar" id="sidebar">
+        <button class="sidebar-close" id="sidebarClose">✕</button>
+        <div class="sidebar-logo">
+          <span class="sparkle">✨</span> MRhijab
+          <span style="font-size: 0.8rem; opacity: 0.8">by maharani</span>
+        </div>
+        <div class="sidebar-tagline">Stylish. Berkualitas. Terjangkau.</div>
+
+        <div class="nav-title">Menu</div>
+        <ul class="nav-list">
+          <li>
+            <a class="nav-link" href="#hero"
+              ><span class="dot"></span>Beranda</a
+            >
+          </li>
+          <li>
+            <a class="nav-link" href="#welcome"
+              ><span class="dot"></span>Tentang Kami</a
+            >
+          </li>
+          <li>
+            <a class="nav-link" href="#contact"
+              ><span class="dot"></span>Kontak</a
+            >
+          </li>
+        </ul>
+
+        <div class="nav-title">Info</div>
+        <ul class="nav-list">
+          <li>
+            <a class="nav-link" href="#" id="orderHistoryNav"
+              ><span class="dot"></span>Riwayat Pesanan</a
+            >
+          </li>
+        </ul>
+
+        <div class="nav-title">Kategori Produk</div>
+        <ul class="nav-list" id="categoryNav">
+          <li>
+            <a class="nav-link cat-link active" data-cat="Semua" href="#catalog"
+              ><span class="dot"></span>Semua Produk</a
+            >
+          </li>
+          <li>
+            <a class="nav-link cat-link" data-cat="Pashmina" href="#catalog"
+              ><span class="dot"></span>Pashmina</a
+            >
+          </li>
+          <li>
+            <a
+              class="nav-link cat-link"
+              data-cat="Hijab Segi Empat"
+              href="#catalog"
+              ><span class="dot"></span>Hijab Segi Empat</a
+            >
+          </li>
+          <li>
+            <a class="nav-link cat-link" data-cat="Hijab Instan" href="#catalog"
+              ><span class="dot"></span>Hijab Instan</a
+            >
+          </li>
+          <li>
+            <a class="nav-link cat-link" data-cat="Abaya" href="#catalog"
+              ><span class="dot"></span>Abaya</a
+            >
+          </li>
+          <li>
+            <a class="nav-link cat-link" data-cat="Gamis" href="#catalog"
+              ><span class="dot"></span>Gamis</a
+            >
+          </li>
+          <li>
+            <a class="nav-link cat-link" data-cat="Tunik" href="#catalog"
+              ><span class="dot"></span>Tunik</a
+            >
+          </li>
+          <li>
+            <a class="nav-link cat-link" data-cat="Inner Hijab" href="#catalog"
+              ><span class="dot"></span>Inner Hijab</a
+            >
+          </li>
+          <li>
+            <a class="nav-link cat-link" data-cat="Aksesoris" href="#catalog"
+              ><span class="dot"></span>Aksesoris</a
+            >
+          </li>
+          <li>
+            <a class="nav-link cat-link" data-cat="Rok Islami" href="#catalog"
+              ><span class="dot"></span>Rok Islami</a
+            >
+          </li>
+          <li>
+            <a class="nav-link cat-link" data-cat="Scrunchie" href="#catalog"
+              ><span class="dot"></span>Scrunchie</a
+            >
+          </li>
+        </ul>
+      </aside>
+      <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+      <!-- ================= MAIN ================= -->
+      <div class="main">
+        <!-- TOPBAR -->
+        <header class="topbar">
+          <button class="hamburger" id="hamburgerBtn">☰</button>
+          <div class="search-wrap">
+            <input
+              type="text"
+              id="searchInput"
+              placeholder="Cari produk, mis. pashmina, abaya, gamis..."
+            />
+            <button id="searchBtn" aria-label="Cari">🔍</button>
+          </div>
+          <div class="topbar-spacer"></div>
+          <button class="cart-btn" id="cartBtn" aria-label="Keranjang">
+            🛍️
+            <span class="cart-badge" id="cartBadge">0</span>
+          </button>
+        </header>
+
+        <!-- HERO -->
+        <section class="hero" id="hero">
+          <button class="hero-arrow left" id="heroPrev">‹</button>
+          <button class="hero-arrow right" id="heroNext">›</button>
+          <div class="hero-track" id="heroTrack">
+            <div class="hero-slide" data-product="1">
+              <div class="hero-text">
+                <div class="hero-eyebrow">Rekomendasi Untukmu</div>
+                <h2 class="hero-title">Pashmina Viscose</h2>
+                <div class="hero-price">Rp 150.000</div>
+                <div class="hero-cta">Lihat di Katalog →</div>
+              </div>
+              <div class="hero-img">
+                <img src="images/pashmina-viscose.png" alt="Pashmina Viscose" />
+              </div>
+            </div>
+            <div class="hero-slide" data-product="4">
+              <div class="hero-text">
+                <div class="hero-eyebrow">Rekomendasi Untukmu</div>
+                <h2 class="hero-title">Abaya Elegan</h2>
+                <div class="hero-price">Rp 350.000</div>
+                <div class="hero-cta">Lihat di Katalog →</div>
+              </div>
+              <div class="hero-img">
+                <img src="images/abaya.png" alt="Abaya" />
+              </div>
+            </div>
+            <div class="hero-slide" data-product="5">
+              <div class="hero-text">
+                <div class="hero-eyebrow">Rekomendasi Untukmu</div>
+                <h2 class="hero-title">Gamis Premium</h2>
+                <div class="hero-price">Rp 500.000</div>
+                <div class="hero-cta">Lihat di Katalog →</div>
+              </div>
+              <div class="hero-img">
+                <img src="images/gamis-premium.png" alt="Gamis Premium" />
+              </div>
+            </div>
+          </div>
+          <div class="hero-dots" id="heroDots"></div>
+        </section>
+
+        <!-- WELCOME -->
+        <section class="welcome" id="welcome">
+          <div class="arch-divider"></div>
+          <h2>Selamat datang di MRhijabs by maharani ✨</h2>
+          <p>
+            Terima kasih telah mengunjungi website kami. MRhijab by maharani
+            hadir untuk memberikan berbagai pilihan fashion yang stylish,
+            berkualitas, dan mengikuti tren terkini dengan harga yang
+            terjangkau. Kami percaya bahwa hijab bukan hanya sekadar pelengkap
+            penampilan, tetapi juga menjadi bagian dari identitas, gaya, dan
+            kepercayaan diri setiap perempuan.
+          </p>
+          <p>
+            Oleh karena itu, kami selalu berkomitmen untuk menghadirkan hijab
+            berkualitas dengan bahan yang nyaman, desain yang elegan, serta
+            memberikan pelayanan yang ramah dan memuaskan bagi setiap pelanggan.
+          </p>
+          <p>
+            Semoga kehadiran MRhijab by maharani dapat menjadi pilihan terbaik
+            untuk memenuhi kebutuhan fashion Anda. Selamat berbelanja dan
+            temukan warna & gaya hijab favorit Anda bersama kami!
+          </p>
+          <div class="signoff">
+            Salam hangat,<br />Tim MRhijab by maharani 🩷✨
+          </div>
+        </section>
+
+        <!-- CATALOG -->
+        <section class="catalog" id="catalog">
+          <div class="catalog-header">
+            <div>
+              <h2>Katalog Produk</h2>
+              <p>Temukan koleksi hijab &amp; fashion muslim favoritmu</p>
+            </div>
+          </div>
+
+          <div class="category-chips" id="categoryChips">
+            <button class="chip active" data-cat="Semua">Semua</button>
+            <button class="chip" data-cat="Pashmina">Pashmina</button>
+            <button class="chip" data-cat="Hijab Segi Empat">
+              Hijab Segi Empat
+            </button>
+            <button class="chip" data-cat="Hijab Instan">Hijab Instan</button>
+            <button class="chip" data-cat="Abaya">Abaya</button>
+            <button class="chip" data-cat="Gamis">Gamis</button>
+            <button class="chip" data-cat="Tunik">Tunik</button>
+            <button class="chip" data-cat="Inner Hijab">Inner Hijab</button>
+            <button class="chip" data-cat="Aksesoris">Aksesoris</button>
+            <button class="chip" data-cat="Rok Islami">Rok Islami</button>
+            <button class="chip" data-cat="Scrunchie">Scrunchie</button>
+          </div>
+
+          <div class="product-grid" id="productGrid"></div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact" id="contact">
+          <div>
+            <h2>Hubungi Kami</h2>
+            <p class="lead">
+              Ada pertanyaan seputar produk atau pesanan? Jangan ragu untuk
+              menghubungi kami melalui kontak berikut.
+            </p>
+            <ul class="contact-list">
+              <li>
+                <div class="contact-icon">📱</div>
+                <a
+                  href="https://wa.me/6283822441190"
+                  target="_blank"
+                  rel="noopener"
+                  >WhatsApp: 0838-2244-1190</a
+                >
+              </li>
+              <li>
+                <div class="contact-icon">✉️</div>
+                <a href="mailto:silviyanimaharani@gmail.com"
+                  >silviyanimaharani@gmail.com</a
+                >
+              </li>
+              <li>
+                <div class="contact-icon">📷</div>
+                <a
+                  href="https://instagram.com/_slvmaharani"
+                  target="_blank"
+                  rel="noopener"
+                  >@_slvmaharani</a
+                >
+              </li>
+              <li>
+                <div class="contact-icon">📍</div>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=Jln.+Rancaekek+Bandung"
+                  target="_blank"
+                  rel="noopener"
+                  >Jln. Rancaekek, Bandung</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="contact-map">
+            <div>
+              <div style="font-size: 2rem; margin-bottom: 10px">🕌</div>
+              <div style="font-size: 0.9rem; color: #f1d9c8">
+                MRhijab by maharani<br />Jln. Rancaekek, Bandung
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <footer>
+          © 2026 MRhijab by maharani. Dibuat dengan 🩷 untuk perempuan Indonesia.
+        </footer>
+      </div>
+    </div>
+
+    <!-- ================= CART DRAWER ================= -->
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+    <div class="cart-drawer" id="cartDrawer">
+      <div class="cart-header">
+        <h3>Keranjang Saya</h3>
+        <button class="cart-close" id="cartClose">✕</button>
+      </div>
+      <div class="cart-items" id="cartItems"></div>
+      <div class="cart-footer">
+        <div class="cart-total">
+          <span>Total</span><span id="cartTotal">Rp 0</span>
+        </div>
+        <div class="cart-actions">
+          <button class="btn-secondary" id="resetCartBtn">Reset</button>
+          <button class="btn-primary" id="checkoutBtn">Pesan Sekarang</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= CHECKOUT MODAL ================= -->
+    <div class="modal-overlay" id="checkoutModal">
+      <div class="modal-box">
+        <button class="modal-close" data-close="checkoutModal">✕</button>
+        <h3>Form Pemesanan</h3>
+        <p class="modal-sub">Lengkapi data dirimu untuk melanjutkan pesanan</p>
+
+        <div class="form-group">
+          <label>Nama Lengkap</label>
+          <input type="text" id="custName" placeholder="Nama pemesan" />
+        </div>
+        <div class="form-group">
+          <label>Alamat Lengkap</label>
+          <textarea
+            id="custAddress"
+            rows="2"
+            placeholder="Alamat pengiriman"
+          ></textarea>
+        </div>
+        <div class="form-group">
+          <label>No. Handphone</label>
+          <input type="text" id="custPhone" placeholder="08xxxxxxxxxx" />
+        </div>
+
+        <label
+          style="
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--brown-600);
+            display: block;
+            margin-bottom: 8px;
+          "
+          >Produk Dipesan</label
+        >
+        <div class="order-list" id="orderList"></div>
+        <div class="order-total-row">
+          <span>Total Bayar</span><span id="orderTotal">Rp 0</span>
+        </div>
+
+        <button class="btn-primary" id="proceedPayBtn" style="width: 100%">
+          Lanjutkan Pembayaran
+        </button>
+      </div>
+    </div>
+
+    <!-- ================= PILIH METODE PEMBAYARAN ================= -->
+    <div class="modal-overlay" id="paymentMethodModal">
+      <div class="modal-box" style="max-width: 440px">
+        <button class="modal-close" data-close="paymentMethodModal">✕</button>
+        <h3>Pilih Metode Pembayaran</h3>
+        <p class="modal-sub">
+          Total tagihan: <strong id="pmTotal">Rp 0</strong>
+        </p>
+        <div class="pay-methods" id="payMethods">
+          <button class="pay-method" data-method="cash">
+            <div class="pay-icon">💵</div>
+            <div class="pay-label">COD / Cash</div>
+          </button>
+          <button class="pay-method" data-method="qris">
+            <div class="pay-icon">🔳</div>
+            <div class="pay-label">QRIS</div>
+          </button>
+          <button class="pay-method" data-method="dana">
+            <div class="pay-icon">💙</div>
+            <div class="pay-label">DANA</div>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= INVOICE PEMESANAN ================= -->
+    <div class="modal-overlay" id="invoiceModal">
+      <div class="modal-box" style="max-width: 480px">
+        <button class="modal-close" data-close="invoiceModal">✕</button>
+        <div id="invoiceContent"></div>
+        <div class="invoice-actions">
+          <button
+            class="btn-secondary"
+            data-close="invoiceModal"
+            style="flex: 1"
+          >
+            Tutup
+          </button>
+          <button class="btn-primary" id="printInvoiceBtn" style="flex: 1">
+            🖨️ Cetak Invoice
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= RIWAYAT PESANAN ================= -->
+    <div class="modal-overlay" id="orderHistoryModal">
+      <div class="modal-box">
+        <button class="modal-close" data-close="orderHistoryModal">✕</button>
+        <h3>Riwayat Pesanan</h3>
+        <p class="modal-sub">Daftar pesanan yang sudah dibuat</p>
+        <div id="orderHistoryList"></div>
+      </div>
+    </div>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
